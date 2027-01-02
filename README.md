@@ -1,10 +1,21 @@
 # RTL Chess Lab
 
-### [▶ Play Chess](https://venkatamanojk.github.io/RTL-Chess-Lab/#play)　·　[Learning dashboard](https://venkatamanojk.github.io/RTL-Chess-Lab/#roadmap)　·　[Open the verification lab](https://venkatamanojk.github.io/RTL-Chess-Lab/#verify)
+### [▶ Play Chess](https://venkatamanojk.github.io/RTL-Chess-Lab/#play)　·　[Clock lab](https://venkatamanojk.github.io/RTL-Chess-Lab/#timing)　·　[Learning dashboard](https://venkatamanojk.github.io/RTL-Chess-Lab/#roadmap)　·　[Open the verification lab](https://venkatamanojk.github.io/RTL-Chess-Lab/#verify)
 
 Play a game with a friend on one device, then explore the digital logic behind a move. The lab runs in your browser. No installation or GitHub account is required.
 
 [![Open the chessboard. RTL Chess Lab includes two-player chess, interactive circuits, a SystemVerilog editor and verification exercises.](chess-lab.jpg)](https://venkatamanojk.github.io/RTL-Chess-Lab/#play)
+
+## New in Version 8 · [Clock lab](https://venkatamanojk.github.io/RTL-Chess-Lab/#timing)
+
+Watch one knight move through two hardware registers. The browser runs a SystemVerilog testbench with Icarus Verilog and displays the resulting waveform.
+
+1. Select **25 ns**. The knight is jumping from f3 to d4.
+2. Choose **Active**, then **After NBA**. With `<=`, the current square becomes d4 and the previous square remembers f3.
+3. Choose **Blocking**. Both registers now contain d4. The second statement read the value just written by the first.
+4. Change the target on the board, then step through later edges to see what changed.
+
+Use **Predict** for four practice questions or **Code & files** for the exact SystemVerilog, VCD waveform and event log. The VCD shows settled values. The in-block `$display` and `$strobe` reports distinguish Active and Postponed at the same timestamp. This example focuses on selected scheduling regions.
 
 ## Try it in one minute
 
@@ -12,7 +23,7 @@ Play a game with a friend on one device, then explore the digital logic behind a
 2. Select **Signals**. The destination is `010101`. Counting from zero, rank 3 is 2 (`010`) and file f is 5 (`101`). Join the two groups to get the six-bit address.
 3. Open **[Verify](https://venkatamanojk.github.io/RTL-Chess-Lab/#verify)** and choose **Ignore friendly pieces**. Test 02 shows why the knight must stay on g1 when its own pawn occupies e2.
 
-## New in Version 7 · Run the lesson code
+## Run the lesson code
 
 Start with [SystemVerilog basics](https://venkatamanojk.github.io/RTL-Chess-Lab/#basics). Predict the output, read the line-by-line explanation and run ten optional examples on wires, widths, signed numbers, clocked logic and more.
 
@@ -51,6 +62,7 @@ Complete the path to download a personalized certificate as a PDF or PNG. This i
 | [SV basics](https://venkatamanojk.github.io/RTL-Chess-Lab/#basics) | Try ten short prediction exercises and run the code. |
 | [Learn](https://venkatamanojk.github.io/RTL-Chess-Lab/#learn) | Work through 30 lessons, from a single bit to a verification scoreboard. |
 | [Circuits](https://venkatamanojk.github.io/RTL-Chess-Lab/#circuits) | Explore gates, a multiplexer, a register, a decoder and a finite state machine. Complete five coding assignments. |
+| [Clock lab](https://venkatamanojk.github.io/RTL-Chess-Lab/#timing) | Follow a connected knight sequence at six rising edges, compare assignment styles and inspect simulation phases. |
 | [Live lab](https://venkatamanojk.github.io/RTL-Chess-Lab/#lab) | Fix three RTL bugs, run 8,192 input combinations and inspect the waveform. |
 | [Verify](https://venkatamanojk.github.io/RTL-Chess-Lab/#verify) | Inject faults, generate repeatable test cases and compare assertion results with functional coverage. Trace the roles of a UVM environment. |
 | [Knight puzzle](https://venkatamanojk.github.io/RTL-Chess-Lab/#puzzle) | Capture three pawns by clocking a knight position register. |
