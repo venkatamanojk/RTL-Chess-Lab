@@ -1,12 +1,25 @@
 # RTL Chess Lab
 
-### [▶ Play Chess](https://venkatamanojk.github.io/RTL-Chess-Lab/#play)　·　[Clock lab](https://venkatamanojk.github.io/RTL-Chess-Lab/#timing)　·　[Learning dashboard](https://venkatamanojk.github.io/RTL-Chess-Lab/#roadmap)　·　[Open the verification lab](https://venkatamanojk.github.io/RTL-Chess-Lab/#verify)
+### [▶ Play Chess](https://venkatamanojk.github.io/RTL-Chess-Lab/#play)　·　[Digital arcade](https://venkatamanojk.github.io/RTL-Chess-Lab/#arcade)　·　[Clock lab](https://venkatamanojk.github.io/RTL-Chess-Lab/#timing)　·　[Learning dashboard](https://venkatamanojk.github.io/RTL-Chess-Lab/#roadmap)　·　[Open the verification lab](https://venkatamanojk.github.io/RTL-Chess-Lab/#verify)
 
 Play a game with a friend on one device, then explore the digital logic behind a move. The lab runs in your browser. No installation or GitHub account is required.
 
 [![Open the chessboard. RTL Chess Lab includes two-player chess, interactive circuits, a SystemVerilog editor and verification exercises.](chess-lab.jpg)](https://venkatamanojk.github.io/RTL-Chess-Lab/#play)
 
-## New in Version 8 · [Clock lab](https://venkatamanojk.github.io/RTL-Chess-Lab/#timing)
+## New in Version 9 · [Digital arcade](https://venkatamanojk.github.io/RTL-Chess-Lab/#arcade)
+
+Start here if you have never written code or played chess. The four games teach digital electronics through 20 short rounds.
+
+| Game | Try this | What you learn |
+| --- | --- | --- |
+| [Binary rook](https://venkatamanojk.github.io/RTL-Chess-Lab/#arcade/rook/1) | Flip switches to reach the marked square. | Binary place value and six-bit addresses |
+| [Gate match](https://venkatamanojk.github.io/RTL-Chess-Lab/#arcade/gates/1) | Match all four lamps in a truth table. | AND, OR, XOR and inversion |
+| [Carry coins](https://venkatamanojk.github.io/RTL-Chess-Lab/#arcade/carry/1) | Trade two coins for one worth twice as much. | Binary addition and carry bits |
+| [Shift train](https://venkatamanojk.github.io/RTL-Chess-Lab/#arcade/shift/1) | Send bits into a four-bit register. | Clock edges, shifting and storage |
+
+Select **Check** to run the circuit with Icarus Verilog in your browser. Choose **Explain code** to learn the syntax, then **Save .sv** to keep a runnable example. Arcade stars are optional. The dashboard progress file carries them between devices and sites.
+
+## [Clock lab](https://venkatamanojk.github.io/RTL-Chess-Lab/#timing)
 
 Watch one knight move through two hardware registers. The browser runs a SystemVerilog testbench with Icarus Verilog and displays the resulting waveform.
 
@@ -59,6 +72,7 @@ Complete the path to download a personalized certificate as a PDF or PNG. This i
 | Open | What you can do |
 | --- | --- |
 | [Play Chess](https://venkatamanojk.github.io/RTL-Chess-Lab/#play) | Play both sides on one board, inspect moves and export a PGN. |
+| [Digital arcade](https://venkatamanojk.github.io/RTL-Chess-Lab/#arcade) | Learn binary, gates, arithmetic and registers in 20 playable rounds. |
 | [SV basics](https://venkatamanojk.github.io/RTL-Chess-Lab/#basics) | Try ten short prediction exercises and run the code. |
 | [Learn](https://venkatamanojk.github.io/RTL-Chess-Lab/#learn) | Work through 30 lessons, from a single bit to a verification scoreboard. |
 | [Circuits](https://venkatamanojk.github.io/RTL-Chess-Lab/#circuits) | Explore gates, a multiplexer, a register, a decoder and a finite state machine. Complete five coding assignments. |
