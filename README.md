@@ -12,6 +12,14 @@ Play a game with a friend on one device, then explore the digital logic behind a
 2. Select **Signals**. The destination is `010101`. Counting from zero, rank 3 is 2 (`010`) and file f is 5 (`101`). Join the two groups to get the six-bit address.
 3. Open **[Verify](https://venkatamanojk.github.io/RTL-Chess-Lab/#verify)** and choose **Ignore friendly pieces**. Test 02 shows why the knight must stay on g1 when its own pawn occupies e2.
 
+## New in Version 7 · Run the lesson code
+
+Start with [SystemVerilog basics](https://venkatamanojk.github.io/RTL-Chess-Lab/#basics). Predict the output, read the line-by-line explanation and run ten optional examples on wires, widths, signed numbers, clocked logic and more.
+
+Try [lesson 3](https://venkatamanojk.github.io/RTL-Chess-Lab/#learn/3). Select **Run code** and then **Inject bug**. Swapping the rank and file bits still passes a1 and h8. The e4 test catches the error. Use **Restore code** to confirm the fix or **Save .sv** to keep the full testbench.
+
+Icarus Verilog runs 27 lesson examples in the browser. Lessons 27–29 show the original concurrent assertion, constraint and covergroup alongside simplified runnable demos. The final scoreboard challenge now runs 9,728 checks, including unknown and high-impedance inputs.
+
 ## Follow the learning path
 
 Start with [one square and one bit](https://venkatamanojk.github.io/RTL-Chess-Lab/#roadmap/1). The [dashboard](https://venkatamanojk.github.io/RTL-Chess-Lab/#roadmap) shows your next activity. You can also jump directly to a chapter.
@@ -40,6 +48,7 @@ Complete the path to download a personalized certificate as a PDF or PNG. This i
 | Open | What you can do |
 | --- | --- |
 | [Play Chess](https://venkatamanojk.github.io/RTL-Chess-Lab/#play) | Play both sides on one board, inspect moves and export a PGN. |
+| [SV basics](https://venkatamanojk.github.io/RTL-Chess-Lab/#basics) | Try ten short prediction exercises and run the code. |
 | [Learn](https://venkatamanojk.github.io/RTL-Chess-Lab/#learn) | Work through 30 lessons, from a single bit to a verification scoreboard. |
 | [Circuits](https://venkatamanojk.github.io/RTL-Chess-Lab/#circuits) | Explore gates, a multiplexer, a register, a decoder and a finite state machine. Complete five coding assignments. |
 | [Live lab](https://venkatamanojk.github.io/RTL-Chess-Lab/#lab) | Fix three RTL bugs, run 8,192 input combinations and inspect the waveform. |
