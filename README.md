@@ -1,6 +1,6 @@
 # RTL Chess Lab
 
-### [▶ Play Chess](https://venkatamanojk.github.io/RTL-Chess-Lab/#play)　·　[Start learning](https://venkatamanojk.github.io/RTL-Chess-Lab/#learn)　·　[Open the verification lab](https://venkatamanojk.github.io/RTL-Chess-Lab/#verify)
+### [▶ Play Chess](https://venkatamanojk.github.io/RTL-Chess-Lab/#play)　·　[Learning dashboard](https://venkatamanojk.github.io/RTL-Chess-Lab/#roadmap)　·　[Open the verification lab](https://venkatamanojk.github.io/RTL-Chess-Lab/#verify)
 
 Play a game with a friend on one device, then explore the digital logic behind a move. The lab runs in your browser. No installation or GitHub account is required.
 
@@ -11,6 +11,29 @@ Play a game with a friend on one device, then explore the digital logic behind a
 1. Open **[Play Chess](https://venkatamanojk.github.io/RTL-Chess-Lab/#play)** and move the white knight from **g1** to **f3**.
 2. Select **Signals**. The destination is `010101`. Counting from zero, rank 3 is 2 (`010`) and file f is 5 (`101`). Join the two groups to get the six-bit address.
 3. Open **[Verify](https://venkatamanojk.github.io/RTL-Chess-Lab/#verify)** and choose **Ignore friendly pieces**. Test 02 shows why the knight must stay on g1 when its own pawn occupies e2.
+
+## Follow the learning path
+
+Start with [one square and one bit](https://venkatamanojk.github.io/RTL-Chess-Lab/#roadmap/1). The [dashboard](https://venkatamanojk.github.io/RTL-Chess-Lab/#roadmap) shows your next activity. You can also jump directly to a chapter.
+
+| Chapter | New SystemVerilog challenge |
+| --- | --- |
+| [01 · Digital foundations](https://venkatamanojk.github.io/RTL-Chess-Lab/#roadmap/1) | Encode a square with six bits. |
+| [02 · Combinational logic](https://venkatamanojk.github.io/RTL-Chess-Lab/#roadmap/2) | Detect a bishop diagonal and reject a zero-length move. |
+| [03 · Clocked logic](https://venkatamanojk.github.io/RTL-Chess-Lab/#roadmap/3) | Count accepted moves on a rising clock edge. |
+| [04 · Design structure](https://venkatamanojk.github.io/RTL-Chess-Lab/#roadmap/4) | Transfer a move using ready, valid and cancel. |
+| [05 · Verification](https://venkatamanojk.github.io/RTL-Chess-Lab/#roadmap/5) | Flag wrong, unknown and undriven results in a scoreboard. |
+
+The course has **48 activities** across 30 board lessons, five circuit assignments, five code challenges, three live debugging exercises and five skill checks. Each check requires three correct answers in one attempt. You can retry after reading the explanations.
+
+Complete the path to download a personalized certificate as a PDF or PNG. This is a self-reported record of study with no external accreditation. Use **Dashboard → Progress file** to transfer completed activities between browsers or sites. Your name and code drafts stay out of the file.
+
+<details>
+<summary>Preview the learning dashboard</summary>
+
+[![Chapter 2 includes jump logic, bishop movement and two debugging labs.](learning-path.jpg)](https://venkatamanojk.github.io/RTL-Chess-Lab/#roadmap/2)
+
+</details>
 
 ## Choose a starting point
 
